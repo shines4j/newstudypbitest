@@ -1,0 +1,17 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/reportExtension/1.0.0/schema.json",
+  "name": "extension",
+  "entities": [
+    {
+      "name": "sales",
+      "measures": [
+        {
+          "name": "test_measure",
+          "dataType": "Double",
+          "expression": "AVERAGE(sales[SALES_AMOUNT])",
+          "formatString": "General Number"
+        }
+      ]
+    }
+  ]
+}
