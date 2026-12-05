@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "SALES_SSIS"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "95d4adff-bf9c-44af-a0dd-3668f9c83513"
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "e2edde930aee017bd746",
+  "position": {
+    "x": 315.1367781155015,
+    "y": 106.50455927051672,
+    "z": 1000,
+    "height": 854.95440729483278,
+    "width": 589.42249240121578,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "sales"
+                    }
+                  },
+                  "Property": "TRANSACTION_DATE"
+                }
+              },
+              "queryRef": "sales.TRANSACTION_DATE",
+              "nativeQueryRef": "TRANSACTION_DATE"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "sales"
+                    }
+                  },
+                  "Property": "CUSTOMER_ID"
+                }
+              },
+              "queryRef": "Sum(sales.CUSTOMER_ID)",
+              "nativeQueryRef": "CUSTOMER_ID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "sales"
+                    }
+                  },
+                  "Property": "PRODUCT_ID"
+                }
+              },
+              "queryRef": "sales.PRODUCT_ID",
+              "nativeQueryRef": "PRODUCT_ID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "sales"
+                    }
+                  },
+                  "Property": "QTY"
+                }
+              },
+              "queryRef": "Sum(sales.QTY)",
+              "nativeQueryRef": "QTY"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "sales"
+                    }
+                  },
+                  "Property": "SALES_AMOUNT"
+                }
+              },
+              "queryRef": "Sum(sales.SALES_AMOUNT)",
+              "nativeQueryRef": "SALES_AMOUNT"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "sales"
+                  }
+                },
+                "Property": "TRANSACTION_DATE"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "bec9a9f70a0140b4bee1",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "sales"
+              }
+            },
+            "Property": "TRANSACTION_DATE"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "52c860720b41bdd709b7",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "sales"
+              }
+            },
+            "Property": "CUSTOMER_ID"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "8c67dfaf626a6aa653be",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "sales"
+              }
+            },
+            "Property": "PRODUCT_ID"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "417736016dd003236ceb",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "sales"
+              }
+            },
+            "Property": "QTY"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "eb0bccae5213bed49237",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "sales"
+              }
+            },
+            "Property": "SALES_AMOUNT"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}
