@@ -84,6 +84,21 @@
               },
               "queryRef": "Sum(sales.SALES_AMOUNT)",
               "nativeQueryRef": "SALES_AMOUNT"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Schema": "extension",
+                      "Entity": "sales"
+                    }
+                  },
+                  "Property": "test_measure"
+                }
+              },
+              "queryRef": "sales.test_measure",
+              "nativeQueryRef": "test_measure"
             }
           ]
         }
@@ -176,6 +191,21 @@
               }
             },
             "Property": "SALES_AMOUNT"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "32d5a06aeda4bd44a5bf",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Schema": "extension",
+                "Entity": "sales"
+              }
+            },
+            "Property": "test_measure"
           }
         },
         "type": "Advanced"

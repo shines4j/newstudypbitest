@@ -5,8 +5,8 @@
     "x": 1107.355623100304,
     "y": 351.61094224924011,
     "z": 1004,
-    "height": 233.43465045592706,
-    "width": 309.30091185410333,
+    "height": 249.48328267477203,
+    "width": 512.09726443769,
     "tabOrder": 1004
   },
   "visual": {
@@ -42,6 +42,35 @@
               },
               "queryRef": "customers.CUSTOMER_NAME",
               "nativeQueryRef": "CUSTOMER_NAME"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "sales"
+                    }
+                  },
+                  "Property": "total_sales"
+                }
+              },
+              "queryRef": "sales.total_sales",
+              "nativeQueryRef": "total_sales"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Schema": "extension",
+                      "Entity": "sales"
+                    }
+                  },
+                  "Property": "shine_dax"
+                }
+              },
+              "queryRef": "sales.shine_dax",
+              "nativeQueryRef": "shine_dax"
             }
           ]
         }
@@ -75,6 +104,35 @@
               }
             },
             "Property": "CUSTOMER_ID"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "4f14e31212aeaf8f91c6",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "sales"
+              }
+            },
+            "Property": "total_sales"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "174a1d4a1282c09732e6",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Schema": "extension",
+                "Entity": "sales"
+              }
+            },
+            "Property": "shine_dax"
           }
         },
         "type": "Advanced"

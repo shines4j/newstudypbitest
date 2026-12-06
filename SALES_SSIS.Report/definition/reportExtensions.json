@@ -8,7 +8,12 @@
         {
           "name": "test_measure",
           "dataType": "Double",
-          "expression": "AVERAGE(sales[SALES_AMOUNT])",
+          "expression": "AVERAGE(sales[SALES_AMOUNT])"
+        },
+        {
+          "name": "shine_dax",
+          "dataType": "Double",
+          "expression": "RANKX(ALL(customers[CUSTOMER_ID]),SUM(sales[SALES_AMOUNT]),,DESC)",
           "formatString": "General Number"
         }
       ]
